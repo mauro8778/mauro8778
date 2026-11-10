@@ -1,7 +1,7 @@
 # ¡Hola! Soy Mauro Diaz 👋
 
 <p align="left">
-  <a href="https://linkedin.com/in/mauro-diaz-a0b8916b" target="_blank">
+  <a href="https://www.linkedin.com/in/mauro-diaz-dev/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:maurodiaz8778@gmail.com">
@@ -87,5 +87,5 @@ Backend para plataformas de comercio electrónico preparado para transacciones y
 
 ## 📬 Contacto
 
-- **LinkedIn:** [linkedin.com/in/mauro-diaz-a0b8916b](https://linkedin.com/in/mauro-diaz-a0b8916b)
+- **LinkedIn:** [linkedin.com/in/mauro-diaz-dev](https://www.linkedin.com/in/mauro-diaz-dev/)
 - **Correo Electrónico:** [maurodiaz8778@gmail.com](mailto:maurodiaz8778@gmail.com)

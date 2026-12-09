@@ -8,6 +8,7 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Buenos_Aires-Argentina-333333?style=for-the-badge&logo=google-maps&logoColor=white" alt="Ubicación" />
+  <img src="https://img.shields.io/badge/Disponibilidad-Inmediata-2EA44F?style=for-the-badge" alt="Disponibilidad Inmediata" />
 </p>
 
 ---
